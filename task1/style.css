@@ -1,0 +1,168 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f7fa;
+color:#222;
+line-height:1.6;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#ffffff;
+border-bottom:1px solid #ddd;
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#2563eb;
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px 8%;
+min-height:90vh;
+gap:40px;
+}
+
+.hero-text{
+flex:1;
+}
+
+.hero-text h3{
+color:#2563eb;
+font-size:22px;
+}
+
+.hero-text h1{
+font-size:60px;
+margin:10px 0;
+}
+
+.hero-text h2{
+font-size:28px;
+font-weight:500;
+color:#555;
+margin-bottom:20px;
+}
+
+.hero-text p{
+max-width:500px;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+background:#2563eb;
+color:#fff;
+padding:12px 28px;
+text-decoration:none;
+border-radius:6px;
+}
+
+.hero-image{
+flex:1;
+display:flex;
+justify-content:center;
+}
+
+.hero-image img{
+width:320px;
+height:320px;
+object-fit:cover;
+border-radius:50%;
+border:6px solid #2563eb;
+background:#ddd;
+}
+
+.about,.contact{
+padding:80px 8%;
+}
+
+.about h2,.contact h2{
+font-size:36px;
+margin-bottom:20px;
+color:#2563eb;
+}
+
+.about p{
+max-width:900px;
+font-size:18px;
+}
+
+.contact-card{
+background:#fff;
+padding:30px;
+border-radius:10px;
+max-width:500px;
+border:1px solid #ddd;
+}
+
+.contact-card p{
+margin:15px 0;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#2563eb;
+color:#fff;
+margin-top:50px;
+}
+
+@media(max-width:768px){
+
+.navbar{
+flex-direction:column;
+gap:15px;
+}
+
+.hero{
+flex-direction:column-reverse;
+text-align:center;
+padding:60px 5%;
+}
+
+.hero-text h1{
+font-size:42px;
+}
+
+.hero-text h2{
+font-size:22px;
+}
+
+.hero-image img{
+width:250px;
+height:250px;
+}
+
+.about,.contact{
+padding:60px 5%;
+}
+
+}
